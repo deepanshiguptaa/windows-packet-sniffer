@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# Windows Python
+*.pyw
+*.exe
+*.dll
+
+# Logs
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE files
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Test coverage reports
+htmlcov/
+.coverage
+.tox/
+.cache/
+nosetests.xml
+coverage.xml
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
+# Pipenv
+Pipfile.lock
+
+# Npcap installer (if you store it)
+npcap-*.exe
+
+# Optional: exclude all hidden files/folders
+.*
